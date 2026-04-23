@@ -1,0 +1,13 @@
+[
+ {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.logiqon.caterbid",
+   "sha256_cert_fingerprints": [
+    "77:14:4F:0D:D4:86:DD:80:5D:A5:8F:0B:EC:37:F6:9E:48:76:3B:00:CF:D8:10:EB:48:10:80:96:5C:AA:D6:4D",
+    "37:FD:9E:73:01:C7:7C:EB:74:B3:55:64:8E:AB:C2:49:B5:A8:CD:94:E5:FA:41:6F:D4:48:73:AE:8A:59:CA:56"
+   ]
+  }
+ }
+]

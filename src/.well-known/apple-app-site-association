@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "NCZRVW2FRK.com.logiqon.caterbid",
+        "paths": [
+          "/connect/*"
+        ]
+      }
+    ]
+  }
+}
